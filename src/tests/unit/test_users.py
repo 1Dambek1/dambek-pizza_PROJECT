@@ -6,7 +6,5 @@ async def test_echo(client):
  "address":"str",
 
  "password":"str"})
-  print(response.json()[""])
-
   assert response.status_code == 200
 
