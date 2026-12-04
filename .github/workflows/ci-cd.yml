@@ -24,4 +24,11 @@ jobs:
           pip install pytest pytest-asyncio httpx
       - name: run
         run: python -m pytest -v
-
+      - name: intall ruff
+        run: pip install ruff
+      - name: run
+        run: ruff check .
+      - name: fixxing
+        run: ruff check . --fix
+      - name: run2
+        run: python -m pytest -v

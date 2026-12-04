@@ -1,13 +1,16 @@
-
 import datetime
 import uuid
+
 from sqlalchemy import ForeignKey
-from src.db import Base
 from sqlalchemy.orm import Mapped, mapped_column
+
+from src.db import Base
+
+
 class Sessions(Base):
- __tablename__ = "sessions"
+    __tablename__ = "sessions"
 
- id:Mapped[uuid.UUID] = mapped_column(primary_key=True)
- user_id:Mapped[int] = mapped_column(ForeignKey("user.id"))
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("user.id"))
 
- exp:Mapped[datetime.datetime]
+    exp: Mapped[datetime.datetime]

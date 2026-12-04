@@ -1,6 +1,7 @@
-from src.db import Base
-from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy import ForeignKey
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+from src.db import Base
 
 # import enum
 # from sqlalchemy import Enum
@@ -12,19 +13,18 @@ from sqlalchemy import ForeignKey
 
 
 class Category(Base):
- __tablename__ = "category"
- id:Mapped[int] = mapped_column(primary_key=True)
- name:Mapped[str]
- products:Mapped[list["Pizza"]] = relationship(uselist=True)
+    __tablename__ = "category"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    name: Mapped[str]
+    products: Mapped[list["Pizza"]] = relationship(uselist=True)
+
 
 class Pizza(Base):
- __tablename__ = 'pizza'
- id:Mapped[int] = mapped_column(primary_key= True)
+    __tablename__ = "pizza"
+    id: Mapped[int] = mapped_column(primary_key=True)
 
- name:Mapped[str]
- price:Mapped[float]
- description:Mapped[str]
+    name: Mapped[str]
+    price: Mapped[float]
+    description: Mapped[str]
 
- cat_id:Mapped[int] = mapped_column(ForeignKey("category.id"))
-
-
+    cat_id: Mapped[int] = mapped_column(ForeignKey("category.id"))

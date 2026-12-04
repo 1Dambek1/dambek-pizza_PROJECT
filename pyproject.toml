@@ -1,3 +1,13 @@
+[tool.ruff]
+line-length = 200
+target-version="py313"
+exclude = [".venv", "alembic/versions"]
+
+
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends"]
+
 [project]
 name = "tests"
 version = "0.1.0"
@@ -26,6 +36,7 @@ dependencies = [
     "pytest-trio>=0.8.0",
     "pytest-twisted>=1.14.3",
     "redis>=8.1.0",
+    "ruff>=0.17.6",
     "sqlalchemy>=2.1.4",
     "twisted>=26.10.0",
     "uvicorn>=0.54.0",
