@@ -32,3 +32,28 @@ jobs:
         run: ruff check . --fix
       - name: run2
         run: python -m pytest -v
+  deploy:
+    needs: test
+    runs-on: ubuntu
+
+    if: github.event_name == "push" && github.ref  == "refs/heads/main"
+
+    steps:
+      - name: Deploy via SSH
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh
+
+          chmod 700 ~/.ssh
+          chmod 600 ~/.ssh/id_ed25519
+
+          ssh "$SSH_USER@$SSH_HOST" "
+            set -e
+            cd /opt/myproject
+            git fetch origin main
+            docker compose up -d --build
+          "

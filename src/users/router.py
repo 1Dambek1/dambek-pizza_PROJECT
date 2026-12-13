@@ -20,7 +20,7 @@ async def register(user_data: CreateUser, session: AsyncSession = Depends(get_se
     await session.flush()
     jwt = await create_acces_token(user.id, session)
     await session.commit()
-    return jwt
+    return {"jwt":jwt}
 
 
 @app.get("/tests/users")

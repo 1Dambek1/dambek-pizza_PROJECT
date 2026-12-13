@@ -1,0 +1,18 @@
+2026-12-11 18:27:11.026 +08:00 | INFO     | __main__:<module>:32 - Detailed execution
+2026-12-11 18:27:15.262 +08:00 | INFO     | __main__:<module>:32 - Detailed execution
+2026-12-11 18:27:19.140 +08:00 | INFO     | __main__:<module>:32 - Detailed execution
+2026-12-11 18:27:28.650 +08:00 | INFO     | __main__:<module>:32 - Detailed execution
+2026-12-11 18:27:41.267 +08:00 | INFO     | __main__:<module>:32 - Detailed execution
+2026-12-11 18:27:45.530 +08:00 | INFO     | __main__:<module>:32 - Detailed execution
+2026-12-11 18:27:48.463 +08:00 | INFO     | __main__:<module>:32 - Detailed execution
+2026-12-11 18:29:58.735 +08:00 | ERROR    | __main__:<module>:43 - An error has been caught in function '<module>', process 'MainProcess' (21780), thread 'MainThread' (26472):
+Traceback (most recent call last):
+
+> File "d:\mine\code\2026\tests\main.py", line 43, in <module>
+    a()
+    └ <function a at 0x000001D561A1A200>
+
+  File "d:\mine\code\2026\tests\main.py", line 41, in a
+    return 1/0
+
+ZeroDivisionError: division by zero
