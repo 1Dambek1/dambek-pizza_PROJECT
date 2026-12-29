@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from src.db import Base
-
+# from src.models.basket import Basket
 from .pizza import Pizza
 
 
@@ -17,4 +17,4 @@ class User(Base):
 
     password: Mapped[str]
 
-    basket: Mapped[list["Pizza"]] = relationship(uselist=True, secondary="basket")
+    # basket: Mapped[list["Pizza"]] = relationship(uselist=True, secondary="basket")

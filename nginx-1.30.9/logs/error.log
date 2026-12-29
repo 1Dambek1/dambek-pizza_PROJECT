@@ -1,0 +1,21 @@
+2026/12/25 19:15:53 [notice] 852#20072: signal process started
+2026/12/25 19:17:14 [notice] 22508#9824: signal process started
+2026/12/25 19:17:26 [notice] 6744#24816: signal process started
+2026/12/29 18:43:37 [error] 22312#29312: *1 CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"
+2026/12/29 18:46:22 [error] 22312#29312: *9 CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/html/openapi.json" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /openapi.json HTTP/1.1", host: "localhost", referrer: "http://localhost/pizza/docs"
+2026/12/29 18:49:03 [error] 22312#29312: *18 CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/html/openapi.json" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /openapi.json HTTP/1.1", host: "localhost", referrer: "http://localhost/pizza/docs"
+2026/12/29 18:49:03 [error] 22312#29312: *18 CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/html/openapi.json" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /openapi.json HTTP/1.1", host: "localhost", referrer: "http://localhost/pizza/docs"
+2026/12/29 18:49:20 [notice] 19488#18512: signal process started
+2026/12/29 18:49:26 [notice] 21700#22744: signal process started
+2026/12/29 18:49:26 [error] 21700#22744: CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/logs/nginx.pid" failed (2: The system cannot find the file specified)
+2026/12/29 18:50:19 [error] 22464#11956: *7 CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/html/echo" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /echo HTTP/1.1", host: "127.0.0.1"
+2026/12/29 18:50:19 [error] 22464#11956: *8 CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/html/echo" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /echo HTTP/1.1", host: "localhost"
+2026/12/29 18:50:33 [error] 22464#11956: *1 upstream timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while reading response header from upstream, client: 127.0.0.1, server: localhost, request: "GET /pizza/docs HTTP/1.1", upstream: "http://127.0.0.1:8000/docs", host: "localhost"
+2026/12/29 18:50:40 [error] 22464#11956: *3 upstream timed out (10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond) while reading response header from upstream, client: 127.0.0.1, server: localhost, request: "GET /pizza/echo HTTP/1.1", upstream: "http://127.0.0.1:8000/echo", host: "localhost"
+2026/12/29 18:56:34 [emerg] 7480#10340: invalid number of arguments in "proxy_pass" directive in D:\mine\code\2026\tests\nginx-1.30.9/conf/nginx.conf:21
+2026/12/29 18:56:41 [emerg] 5032#14564: invalid number of arguments in "proxy_pass" directive in D:\mine\code\2026\tests\nginx-1.30.9/conf/nginx.conf:21
+2026/12/29 18:56:45 [emerg] 27616#12440: invalid number of arguments in "proxy_pass" directive in D:\mine\code\2026\tests\nginx-1.30.9/conf/nginx.conf:21
+2026/12/29 18:58:02 [notice] 24424#27080: signal process started
+2026/12/29 18:58:04 [notice] 28176#21324: signal process started
+2026/12/29 18:58:04 [error] 28176#21324: CreateFile() "D:\mine\code\2026\tests\nginx-1.30.9/logs/nginx.pid" failed (2: The system cannot find the file specified)
+2026/12/29 19:01:53 [notice] 28044#22056: signal process started
